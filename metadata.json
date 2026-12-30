@@ -1,0 +1,6 @@
+{
+  "name": "Patang Baaz: Indian Kite Flying",
+  "description": "Authentic Indian rooftop kite flying and pech cutting game with Patang and Dor shop, coin rewards, and Unity Ads integration slots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
